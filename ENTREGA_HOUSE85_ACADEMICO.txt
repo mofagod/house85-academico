@@ -68,7 +68,7 @@ Resultados de validación:
 - Conexión con MongoDB validada mediante API.
 
 Link del video de sustentación:
-PENDIENTE_AGREGAR_LINK_DEL_VIDEO
+https://youtu.be/ruWO4Xh7Hzs
 
 Link del repositorio:
-PENDIENTE_AGREGAR_LINK_DEL_REPOSITORIO
+https://github.com/mofagod/house85-academico
