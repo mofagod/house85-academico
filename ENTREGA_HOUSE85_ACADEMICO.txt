@@ -1,0 +1,74 @@
+Evidencia final - Módulo técnico Angular
+
+Proyecto:
+House85 Académico - Gestión de zonas de domicilio
+
+Descripción:
+Aplicación académica compuesta por un backend API REST y un frontend Angular. Permite administrar zonas de domicilio mediante operaciones CRUD: consultar, crear, editar y eliminar registros.
+
+Tecnologías utilizadas:
+- Angular 22
+- TypeScript
+- Bootstrap 5
+- Reactive Forms
+- Node.js
+- Express
+- MongoDB Atlas
+- Mongoose
+- Jest
+- Supertest
+
+Backend:
+cd backend
+npm install
+npm run dev
+npm test
+
+Frontend:
+cd frontend/house85-zonas-app
+npm install
+npm start
+npm run build
+npm test -- --watch=false
+
+URL backend:
+http://localhost:4000
+
+Endpoint principal:
+http://localhost:4000/api/zonas-domicilio
+
+URL frontend:
+http://localhost:4200
+
+Funcionalidades demostradas:
+- Listar zonas de domicilio desde MongoDB.
+- Crear una zona nueva.
+- Editar una zona existente.
+- Eliminar una zona.
+- Validar campos del formulario.
+- Consumir la API desde un servicio Angular.
+- Usar modelo TypeScript para estructurar los datos.
+
+Archivos importantes:
+- README.md
+- backend/README.md
+- frontend/house85-zonas-app/README.md
+- backend/.env.example
+- frontend/house85-zonas-app/src/app/models/zona-domicilio.ts
+- frontend/house85-zonas-app/src/app/services/zona-domicilio.service.ts
+- frontend/house85-zonas-app/src/app/app.ts
+- frontend/house85-zonas-app/src/app/app.html
+- frontend/house85-zonas-app/src/app/app.css
+
+Resultados de validación:
+- Backend: 6 pruebas aprobadas.
+- Frontend: build correcto.
+- Frontend: 2 pruebas aprobadas.
+- CRUD probado manualmente en navegador.
+- Conexión con MongoDB validada mediante API.
+
+Link del video de sustentación:
+PENDIENTE_AGREGAR_LINK_DEL_VIDEO
+
+Link del repositorio:
+PENDIENTE_AGREGAR_LINK_DEL_REPOSITORIO

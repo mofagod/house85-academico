@@ -1,0 +1,5 @@
+backend/node_modules/
+backend/.env
+frontend/house85-zonas-app/node_modules/
+frontend/house85-zonas-app/.angular/
+frontend/house85-zonas-app/dist/
